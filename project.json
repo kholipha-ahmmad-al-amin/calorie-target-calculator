@@ -1,0 +1,7 @@
+{
+  "name": "calorie-target-calculator",
+  "title": "Calorie Target Calculator",
+  "description": "Calculates an estimated daily calorie target from age, weight, height, and activity.",
+  "kind": "web",
+  "index": 2
+}
